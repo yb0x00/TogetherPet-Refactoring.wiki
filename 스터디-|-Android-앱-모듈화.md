@@ -9,7 +9,8 @@
 - 멀티 모듈
     - 유지 관리, 품질을 위해 코드베이스를 구조화하는 방법
     - 각 기능은 별도 모듈 형태로 구성
-        - 관심사 분리 원칙 참[WIKI-Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
+        - 관심사 분리 원칙 참고
+            - [WIKI-Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
         - 각 모듈 별로 소유자 설정 가능
         - 캡슐화
         - 테스트 용이
